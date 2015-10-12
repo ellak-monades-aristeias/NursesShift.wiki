@@ -1,7 +1,7 @@
 Καλώς ήρθατε στο Wiki του προγράμματος NursesShift
 
 # Δομή Wiki
-## Η Ιδέα
+## [Η Ιδέα](https://github.com/ellak-monades-aristeias/NursesShift/wiki/%CE%97-%CE%99%CE%B4%CE%B5%CE%AC)
 ## Η Ομάδα
 ## Η Εφαρμογή
 ## Που απευθύνεται
